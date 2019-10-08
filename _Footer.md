@@ -1,1 +1,1 @@
-**Please cite**: J. Zeng, L. Cao, J.Z.H. Zhang, C.H. Chin, T. Zhu: ReacNetGen: an Automatic Reaction Network Generator for Reactive Molecular Dynamic Simulations, 2018, doi: 10.26434/chemrxiv.7421534
+**Please cite**: ReacNetGenerator: an Automatic Reaction Network Generator for Reactive Molecular Dynamic Simulations, 2018, doi: 10.26434/chemrxiv.7421534
